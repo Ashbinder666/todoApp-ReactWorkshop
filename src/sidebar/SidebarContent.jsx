@@ -18,7 +18,7 @@ const SidebarContent = () => {
         <i className="bi bi-columns-gap" style={{ fontSize: "32px" }}></i>
         <ul className="nav nav-pills flex-column mb-auto mt-5">
           {Navlinks.map((link) => (
-            <li className="nav-item">
+            <li className="nav-item" key={link.name}>
               <a className="nav-link link-dark" href={link.href} key={link.id}>
                 <i className={`bi ${link.icons} me-3`}></i>
                 {link.name}
@@ -29,7 +29,7 @@ const SidebarContent = () => {
         <hr></hr>
         <div>
           <p>Username</p>
-          <i class="bi bi-box-arrow-right"></i> Logout
+          <i className="bi bi-box-arrow-right"></i> Logout
         </div>
       </div>
     );

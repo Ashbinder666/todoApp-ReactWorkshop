@@ -1,0 +1,5 @@
+@media (min-width: 1200px) {
+  .container-lg {
+      max-width: 800px !important;
+  }
+}
