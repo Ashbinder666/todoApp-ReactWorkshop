@@ -12,14 +12,16 @@ const SidebarContent = () => {
  
     return (
       <div
-        className="d-flex flex-column flex-shrink-0 p-5 bg-light"
+        className="d-flex flex-column flex-shrink-0 p-5 bg-body-tertiary"
         style={{ height: "100vh" }}
       >
         <i className="bi bi-columns-gap" style={{ fontSize: "32px" }}></i>
         <ul className="nav nav-pills flex-column mb-auto mt-5">
           {Navlinks.map((link) => (
             <li className="nav-item" key={link.name}>
-              <a className="nav-link link-dark" href={link.href} key={link.id}>
+              <a
+                className="nav-link link-body-emphasis" href={link.href} key={link.id}
+              >
                 <i className={`bi ${link.icons} me-3`}></i>
                 {link.name}
               </a>
